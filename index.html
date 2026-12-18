@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FRAME - Explore beautiful photography and visual stories.">
+
+    <title>FRAME | Visual Stories</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">FRAME<span>.</span></a>
+
+        <div class="nav-right">
+            <span>VISUAL JOURNAL / 2026</span>
+            <a href="#gallery">EXPLORE ↗</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+
+        <div class="hero-label">
+            A COLLECTION OF MOMENTS
+        </div>
+
+        <h1>
+            See the world.<br>
+            <span>Feel the moment.</span>
+        </h1>
+
+        <p>
+            Every photograph tells a story.
+            Discover beauty in the details.
+        </p>
+
+        <a href="#gallery" class="explore-btn">
+            DISCOVER GALLERY ↓
+        </a>
+
+    </header>
+
+    <!-- Gallery Section -->
+    <main id="gallery">
+
+        <section class="gallery-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="small-label">
+                        CURATED COLLECTION
+                    </span>
+
+                    <h2>
+                        Selected Frames<span>.</span>
+                    </h2>
+                </div>
+
+                <p id="image-count">
+                    12 VISUAL STORIES
+                </p>
+
+            </div>
+
+            <!-- Filters and Search -->
+            <div class="toolbar">
+
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">
+                        All
+                    </button>
+
+                    <button class="filter-btn" data-filter="nature">
+                        Nature
+                    </button>
+
+                    <button class="filter-btn" data-filter="wildlife">
+                        Wildlife
+                    </button>
+
+                    <button class="filter-btn" data-filter="architecture">
+                        Architecture
+                    </button>
+
+                    <button class="filter-btn" data-filter="travel">
+                        Travel
+                    </button>
+                </div>
+
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Search frames..."
+                >
+
+            </div>
+
+            <!-- Images appear here using JavaScript -->
+            <div class="gallery" id="gallery-grid"></div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <a href="#" class="logo">
+            FRAME<span>.</span>
+        </a>
+
+        <p>
+            CAPTURING MOMENTS. CREATING STORIES.
+        </p>
+
+        <span>
+            © 2026 FRAME VISUAL JOURNAL
+        </span>
+
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="close">
+            &times;
+        </button>
+
+        <button class="nav-btn prev-btn" id="prev">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightbox-img"
+                src=""
+                alt="Selected photograph"
+            >
+
+            <div class="lightbox-info">
+
+                <span id="lightbox-category"></span>
+
+                <h2 id="lightbox-title"></h2>
+
+                <p id="lightbox-counter"></p>
+
+            </div>
+
+        </div>
+
+        <button class="nav-btn next-btn" id="next">
+            &#10095;
+        </button>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
